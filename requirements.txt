@@ -1,0 +1,2 @@
+# Document, spreadsheet, presentation, and image conversion support
+markitdown[all]>=0.1.0
